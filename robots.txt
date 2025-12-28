@@ -1,0 +1,31 @@
+# Robots.txt para Website Virtualnauta
+# Otimizado para SEO
+
+User-agent: *
+Allow: /
+
+# Páginas principais
+Allow: /index.html
+Allow: /sobre.html
+Allow: /servicos.html
+Allow: /formacao.html
+Allow: /recrutamento.html
+Allow: /prompts.html
+Allow: /blog.html
+Allow: /contato.html
+
+# Assets
+Allow: /styles/
+Allow: /scripts/
+Allow: /images/
+
+# Sitemap
+Sitemap: https://seudominio.com/sitemap.xml
+
+# Diretórios a bloquear (se necessário)
+# Disallow: /admin/
+# Disallow: /private/
+# Disallow: /cgi-bin/
+
+# Configurações de crawling
+Crawl-delay: 10

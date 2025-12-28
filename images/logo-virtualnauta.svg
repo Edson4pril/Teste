@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 40" fill="none">
+  <!-- V maiúsculo estilizado -->
+  <path d="M5 35L15 10L20 18L25 10L35 35" stroke="#2563eb" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  
+  <!-- N estilizado -->
+  <path d="M42 35V10L52 28L62 10V35" stroke="#2563eb" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  
+  <!-- Texto: Virtualnauta -->
+  <text x="75" y="28" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="20" font-weight="700" fill="#0f172a">Virtual</text>
+  <text x="155" y="28" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="20" font-weight="700" fill="#2563eb">nauta</text>
+</svg>

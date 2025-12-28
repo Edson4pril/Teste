@@ -1,0 +1,54 @@
+[
+  {
+    "query": "Futuristic technology abstract background, dark blue and purple colors, digital network, innovation theme, high quality professional",
+    "image_info": {
+      "url": "https://static.vecteezy.com/system/resources/previews/060/615/203/non_2x/blue-futuristic-technology-abstract-background-with-glowing-hexagonal-nodes-data-visualizations-modern-digital-network-concept-vector.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 138793,
+      "width": 1742,
+      "height": 980,
+      "total_pixels": 1707160,
+      "basic_score": 0.826847450827213,
+      "file_name": "futuristic-blue-digital-technology-interface-background.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 92.0,
+      "explanation": "The image aligns almost perfectly with the search query, presenting a sleek, futuristic interface with data elements and geometric shapes. It effectively conveys themes of innovation and digital networks. While the prompt requested purple colors which are largely absent, the dark blue aesthetic is professional and high-quality, making it ideal for technology backgrounds.",
+      "file_name": "futuristic-blue-digital-technology-interface-background.jpg",
+      "caption": "A futuristic abstract technology background featuring a central glowing hexagon surrounded by floating digital data screens, charts, and a world map in a dark blue neon environment.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Futuristic technology abstract background, dark blue and purple colors, digital network, innovation theme, high quality professional",
+    "image_info": {
+      "url": "https://thumbs.dreamstime.com/b/digital-cyberspace-particles-data-network-connections-future-technology-abstract-background-concept-177798617.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 49330,
+      "width": 800,
+      "height": 450,
+      "total_pixels": 360000,
+      "basic_score": 0.8078975455382358,
+      "file_name": "futuristic-blue-digital-network-data-stream.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 90.0,
+      "watermark_score": 50.0,
+      "overall_score": 78.0,
+      "explanation": "The image is an excellent match for the search query, featuring a high-quality abstract representation of a digital network with data packets and a futuristic grid. The deep blue color palette fits the request perfectly. However, the image contains visible stock agency watermarks (faint swirls and text overlays), which lowers the watermark score significantly.",
+      "file_name": "futuristic-blue-digital-network-data-stream.jpg",
+      "caption": "An abstract 3D illustration of a futuristic digital landscape featuring a perspective grid of flowing data, floating folder icons with technical data labels, and a glowing horizon in a deep blue theme.",
+      "recommend": true,
+      "error": ""
+    }
+  }
+]
